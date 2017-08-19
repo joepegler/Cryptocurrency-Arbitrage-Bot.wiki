@@ -34,4 +34,3 @@ Balance on Poloniex: 689.66 USD, 0.0000 BTC
 Balance on Bitfinex: 1354.84 USD, 0.0000 BTC
 
 Before the opportunity we had $2000.00 in cash and now we have $2044.50. So even though during the trade the market lost 33%, we made a 2.2% profit (trading fees not considered).
- :+1: 14  
